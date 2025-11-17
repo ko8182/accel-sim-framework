@@ -1,4 +1,9 @@
-# Welcome to the top-level repo of Accel-Sim and AccelWattch
+
+**Note (Personal fork / backup)**  
+> This repository is a personal copy of the original
+> [accel-sim/accel-sim-framework](https://github.com/accel-sim/accel-sim-framework),
+> used for my own experiments and backups. All original code and documentation
+> are owned by the Accel-Sim authors and distributed under the GPLv3 license.
 [![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/accel-sim/accel-sim-framework)  
 [![Long Tests](https://github.com/accel-sim/accel-sim-framework/actions/workflows/long-tests.yml/badge.svg)](https://github.com/accel-sim/accel-sim-framework/actions/workflows/long-tests.yml)
 [![Short Tests](https://github.com/accel-sim/accel-sim-framework/actions/workflows/short-tests.yml/badge.svg)](https://github.com/accel-sim/accel-sim-framework/actions/workflows/short-tests.yml)
